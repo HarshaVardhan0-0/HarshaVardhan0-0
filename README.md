@@ -1,127 +1,90 @@
-# Hi, I'm Harsha Vardhan 
+# Harsha Vardhan
 
-### Aspiring Data Scientist | Machine Learning & AI Enthusiast | Python Developer
+**Computer Science & Engineering Student | Aspiring Data Scientist | Machine Learning & AI**
 
-I'm a Computer Science and Engineering student passionate about building intelligent systems, exploring machine learning algorithms, and solving real-world problems through data-driven approaches.
+I am a Computer Science and Engineering student interested in developing intelligent, data-driven solutions to real-world problems. My technical interests lie in Data Science, Machine Learning, Artificial Intelligence, and Natural Language Processing.
 
-I enjoy understanding how algorithms work, experimenting with different models, analysing results, and turning technical concepts into practical applications.
+I enjoy working with data, understanding algorithms, evaluating machine learning models, and translating theoretical concepts into practical applications.
 
-- 🎓 Pursuing **B.Tech in Computer Science and Engineering**
-- 📊 Interested in **Data Science, Machine Learning and Artificial Intelligence**
-- 🐍 Strengthening my expertise in **Python, Data Analysis and Machine Learning**
-- 🔍 Exploring applications of ML in **Cybersecurity, NLP and Intelligent Systems**
-- 💡 Interested in developing practical, research-oriented projects
-- 🎯 Aspiring to pursue advanced studies and build a career in Data Science
+Currently, I am strengthening my foundation in Python, data analysis, and machine learning while developing projects that explore the applications of intelligent systems.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Programming Languages
-
-- Python
-- JavaScript
-- HTML & CSS
-
-### Data Science & Machine Learning
-
-- NumPy
-- Pandas
-- Scikit-learn
-- XGBoost
-- Data Preprocessing
-- Feature Engineering
-- Model Evaluation and Performance Analysis
-
-### Machine Learning Concepts
-
-- Supervised & Unsupervised Learning
-- Classification
-- Natural Language Processing (NLP)
-- TF-IDF & Feature Extraction
-- Confusion Matrix, Precision, Recall & F1-Score
-
-### Data Visualization
-
-- Matplotlib
-- Seaborn
-- Tableau
-- Plotly
-
-### Tools & Development Environments
-
-- Jupyter Notebook
-- Anaconda
-- VS Code
-- JetBrains IDEs
-- Git & GitHub
-
-### Application Development & Databases
-
-- Flask
-- MySQL
+| Category                  | Technologies & Concepts                                                  |
+| ------------------------- | ------------------------------------------------------------------------ |
+| Programming               | Python, JavaScript, HTML, CSS                                            |
+| Data Analysis             | NumPy, Pandas, Microsoft Excel                                           |
+| Machine Learning          | Scikit-learn, XGBoost, LightGBM                                          |
+| Data Visualization        | Matplotlib, Seaborn, Tableau, Plotly                                     |
+| Machine Learning Concepts | Classification, Anomaly Detection, Feature Engineering, Model Evaluation |
+| NLP                       | Text Preprocessing, Tokenization, TF-IDF, Feature Extraction             |
+| Development Tools         | Jupyter Notebook, Anaconda, VS Code, JetBrains IDEs                      |
+| Databases & Frameworks    | MySQL, Flask                                                             |
+| Version Control           | Git, GitHub                                                              |
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-### 1. Anomaly Detection in Network Traffic Using Advanced Machine Learning Techniques
+### 01. Anomaly Detection in Network Traffic Using Advanced Machine Learning Techniques
 
-An ML-based cybersecurity project focused on identifying unusual patterns in network traffic and supporting the detection of potential network threats.
+**Domain:** Machine Learning | Cybersecurity
 
-**Technologies:** Python, NumPy, Pandas, Scikit-learn, XGBoost, LightGBM, Matplotlib and Seaborn.
+An intelligent network traffic analysis project focused on identifying anomalous patterns in network activity using machine learning techniques.
 
-**Key Concepts Explored:**
+**Technical Focus**
 
-- Supervised and unsupervised learning
-- Anomaly detection techniques
-- Machine learning model comparison
+- Machine learning-based anomaly detection
+- Model comparison and performance evaluation
+- Identification of potentially suspicious network behaviour
 
-### 2. A Multi-Model Intelligent Approach for Rumour Detection in Social Networks
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn
 
-An NLP and machine learning project designed to identify potentially misleading information and rumours shared across social networks.
+### 02. A Multi-Model Intelligent Approach for Rumour Detection in Social Networks
 
-**Technologies & Concepts:** Python, Machine Learning, NLP, TF-IDF, Text Preprocessing and Contextual Embeddings.
+**Domain:** Machine Learning | Natural Language Processing
 
-**Key Components:**
+A multi-model machine learning approach for identifying potentially misleading information and rumours circulating across social networks.
 
-- Stop-word removal and feature extraction
-- Comparison of multiple machine learning classifiers
-- Evaluation using Accuracy, Precision, Recall and F1-Score
+**Technical Focus**
+
+- Text cleaning, tokenization and preprocessing
+- Comparative analysis of machine learning classifiers
+- Performance evaluation using Accuracy, Precision, Recall and F1-score
+
+**Technologies:** Python, NLP, Scikit-learn, TF-IDF, Machine Learning
 
 ---
 
-## 📚 Areas of Interest
+## Areas of Interest
 
-- Data Science & Data Analytics
-- Artificial Intelligence & Machine Learning
+- Data Science and Advanced Analytics
+- Machine Learning and Artificial Intelligence
 - Natural Language Processing
-- Cybersecurity & Intelligent Threat Detection
-- Data-driven Decision Making
-- Intelligent System Development
+- Cybersecurity&#x20;
 
 ---
 
-## 🌱 Currently Learning
+## Current Learning Focus
 
 - Advanced Python for Data Science
-- Machine Learning Model Optimization
-- Exploratory Data Analysis (EDA)
+- Exploratory Data Analysis
 - Statistical Analysis and Data Interpretation
+- Machine Learning Optimization
 - Deep Learning Fundamentals
 - End-to-End Machine Learning Applications
-- Cloud and Deployment Fundamentals
+- Model Deployment and Cloud Fundamentals
 
 ---
 
-## 🤝 Let's Connect
+## Professional Connections
 
-I'm always interested in connecting with developers, researchers, students and professionals working in Data Science, Artificial Intelligence and Machine Learning.
+**LinkedIn:** [Harsha Vardhan](https://www.linkedin.com/in/harshavardhan-namana-321i/)
 
-- **GitHub:** [@helloguys-onl](https://github.com/helloguys-onl)
-- **LinkedIn:** [Harsha Vardhan](https://www.linkedin.com/in/harshavardhan-namana-321i/)
+**GitHub:** [helloguys-onl](https://github.com/helloguys-onl)
 
 ---
 
-###
-
+*Focused on learning, experimentation, and building practical intelligent solutions.*
