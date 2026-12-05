@@ -1,4 +1,4 @@
-# Hi, I'm Harsha Vardhan 👋
+# Hi, I'm Harsha Vardhan 
 
 ### Aspiring Data Scientist | Machine Learning & AI Enthusiast | Python Developer
 
