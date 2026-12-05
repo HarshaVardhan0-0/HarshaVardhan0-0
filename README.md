@@ -18,43 +18,47 @@ I enjoy understanding how algorithms work, experimenting with different models, 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 - Python
 - JavaScript
 - HTML & CSS
 
 ### Data Science & Machine Learning
+
 - NumPy
 - Pandas
 - Scikit-learn
 - XGBoost
-- LightGBM
 - Data Preprocessing
 - Feature Engineering
 - Model Evaluation and Performance Analysis
 
 ### Machine Learning Concepts
+
 - Supervised & Unsupervised Learning
 - Classification
 - Anomaly Detection
 - Natural Language Processing (NLP)
 - TF-IDF & Feature Extraction
-- Model Comparison
 - Confusion Matrix, Precision, Recall & F1-Score
 
 ### Data Visualization
+
 - Matplotlib
 - Seaborn
-- Microsoft Excel
+- Tableau
+- Plotly
 
 ### Tools & Development Environments
+
 - Jupyter Notebook
 - Anaconda
 - VS Code
-- Spyder
 - JetBrains IDEs
 - Git & GitHub
 
 ### Application Development & Databases
+
 - Flask
 - MySQL
 
@@ -69,6 +73,7 @@ An ML-based cybersecurity project focused on identifying unusual patterns in net
 **Technologies:** Python, NumPy, Pandas, Scikit-learn, XGBoost, LightGBM, Matplotlib and Seaborn.
 
 **Key Concepts Explored:**
+
 - Network traffic analysis and preprocessing
 - Supervised and unsupervised learning
 - Anomaly detection techniques
@@ -83,6 +88,7 @@ An NLP and machine learning project designed to identify potentially misleading 
 **Technologies & Concepts:** Python, Machine Learning, NLP, TF-IDF, Text Preprocessing and Contextual Embeddings.
 
 **Key Components:**
+
 - Text cleaning and tokenization
 - Stop-word removal and feature extraction
 - TF-IDF and contextual text representations
@@ -98,7 +104,6 @@ An NLP and machine learning project designed to identify potentially misleading 
 - Artificial Intelligence & Machine Learning
 - Natural Language Processing
 - Cybersecurity & Intelligent Threat Detection
-- Predictive Modelling
 - Data-driven Decision Making
 - Intelligent System Development
 
@@ -113,17 +118,17 @@ An NLP and machine learning project designed to identify potentially misleading 
 - Deep Learning Fundamentals
 - End-to-End Machine Learning Applications
 - Cloud and Deployment Fundamentals
+
 ---
 
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, researchers, students and professionals working in Data Science, Artificial Intelligence and Machine Learning.
 
-- **GitHub:** [@HarshaVardhan0-0](https://github.com/HarshaVardhan0-0/)
+- **GitHub:** [@helloguys-onl](https://github.com/helloguys-onl)
 - **LinkedIn:** [Harsha Vardhan](https://www.linkedin.com/in/harshavardhan-namana-321i/)
 
 ---
 
-
-
+###
 
