@@ -113,22 +113,13 @@ An NLP and machine learning project designed to identify potentially misleading 
 - Deep Learning Fundamentals
 - End-to-End Machine Learning Applications
 - Cloud and Deployment Fundamentals
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=helloguys-onl&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=helloguys-onl&layout=compact&theme=tokyonight&hide_border=true)
-
 ---
 
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, researchers, students and professionals working in Data Science, Artificial Intelligence and Machine Learning.
 
-- **GitHub:** [@helloguys-onl](https://github.com/helloguys-onl)
+- **GitHub:** [@HarshaVardhan0-0](https://github.com/HarshaVardhan0-0/)
 - **LinkedIn:** [Harsha Vardhan](https://www.linkedin.com/in/harshavardhan-namana-321i/)
 
 ---
