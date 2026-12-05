@@ -37,7 +37,6 @@ I enjoy understanding how algorithms work, experimenting with different models, 
 
 - Supervised & Unsupervised Learning
 - Classification
-- Anomaly Detection
 - Natural Language Processing (NLP)
 - TF-IDF & Feature Extraction
 - Confusion Matrix, Precision, Recall & F1-Score
@@ -74,12 +73,9 @@ An ML-based cybersecurity project focused on identifying unusual patterns in net
 
 **Key Concepts Explored:**
 
-- Network traffic analysis and preprocessing
 - Supervised and unsupervised learning
 - Anomaly detection techniques
 - Machine learning model comparison
-- Performance evaluation and visualization
-- Cybersecurity threat detection
 
 ### 2. A Multi-Model Intelligent Approach for Rumour Detection in Social Networks
 
@@ -89,12 +85,9 @@ An NLP and machine learning project designed to identify potentially misleading 
 
 **Key Components:**
 
-- Text cleaning and tokenization
 - Stop-word removal and feature extraction
-- TF-IDF and contextual text representations
 - Comparison of multiple machine learning classifiers
 - Evaluation using Accuracy, Precision, Recall and F1-Score
-- Confusion matrix-based performance analysis
 
 ---
 
